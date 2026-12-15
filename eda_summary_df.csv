@@ -1,0 +1,9 @@
+,Question_Section,Variables_Created,Columns_Used,Analysis_Type,Business_Analysis
+0,Q1 - Sales & Profit Distribution,"df['SalesAmount'], df['Profit']","['SalesAmount', 'Profit']",Univariate Distribution (Histogram + KDE),Understand order value & profit spread; identify right-skewness and loss-making orders
+1,Q2 - Monthly Revenue & Profit Trend,"monthly_revenue, monthly_profit","['YearMonth', 'SalesAmount', 'Profit']",Time-Series Trend Analysis (Line Plot),Identify sales & profit trends over time (Jan 2024 - Jul 2026) and seasonal dips/peaks
+2,Q3 - Category Performance,"category_revenue, category_profit","['Category', 'SalesAmount', 'Profit']",Categorical Comparison (Bar Plot),Identify high-performing categories (Home & Electronics lead; Books lags)
+3,Q4 - Regional Performance,region_revenue,"['Region', 'SalesAmount']",Geographical Comparison (Bar Plot),Identify best-performing regions (South & West lead; East needs growth focus)
+4,Q5 - Discount & Quantity Impact,dis_vs_sales,"['DiscountPct', 'Quantity', 'SalesAmount']",Bivariate Relationship (Scatter Plot),Evaluate discount & quantity impact on order value and profit margin
+5,Q6 - Multivariate Correlation,"num_cols, correlation","['Age', 'Quantity', 'UnitPrice', 'DiscountPct', 'SalesAmount', 'Profit', 'CostPrice', 'SellingPrice', 'Year', 'Month', 'ProfitMarginPct']",Correlation Matrix (Heatmap),"Identify key revenue/profit drivers (Sales-Profit 0.91, Discount-Profit -0.24)"
+6,Outlier Detection,df['SalesAmount'] (Boxplot),['SalesAmount'],Outlier & Spread Analysis (Boxplot),"Detect extreme high-value orders (> ₹41,000) without blindly deleting valid VIP orders"
+7,Top Products,top_products,"['ProductName', 'SalesAmount']",Top-N Ranking (Horizontal Bar Plot),"Identify top revenue-generating SKUs (Bedsheet, Power Bank, Hair Dryer, etc.) for inventory focus"
